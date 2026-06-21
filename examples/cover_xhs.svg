@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200">
+  <defs>
+    <filter id="rough" x="-6%" y="-6%" width="112%" height="112%">
+      <feTurbulence type="turbulence" baseFrequency="0.011 0.014" numOctaves="2" seed="4" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="2.3" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
+
+  <!-- 纯白背景 -->
+  <rect width="900" height="1200" fill="#ffffff"/>
+
+  <!-- ===== 核心构图（竖图可铺满） ===== -->
+  <g filter="url(#rough)" fill="none" stroke="#1c1c1c" stroke-linecap="round" stroke-linejoin="round">
+
+    <!-- 上：被困在豪华信息图边框里、皱眉的小人 -->
+    <rect x="250" y="150" width="400" height="320" stroke-width="5"/>
+    <g stroke-width="3">
+      <path d="M278 186 h36 M306 178 l8 8 -8 8"/>
+      <path d="M278 232 h36 M306 224 l8 8 -8 8"/>
+      <path d="M278 278 h36 M306 270 l8 8 -8 8"/>
+      <rect x="586" y="186" width="40" height="26"/>
+      <circle cx="606" cy="258" r="15"/>
+      <path d="M586 312 h40 M586 332 h26 M586 352 h40"/>
+    </g>
+    <circle cx="450" cy="290" r="34" stroke-width="5"/>
+    <path d="M434 282 q16 -12 32 0" stroke-width="4"/>
+    <path d="M440 302 q10 8 20 0" stroke-width="3.6"/>
+    <path d="M450 324 v66 M450 342 l-30 22 M450 342 l30 22 M450 390 l-24 34 M450 390 l24 34" stroke-width="4.6"/>
+
+    <!-- 中间向下的箭头：从"被困"指向"轻松" -->
+    <path d="M450 510 v120 M450 630 l-26 -30 M450 630 l26 -30" stroke-width="6"/>
+
+    <!-- 下：对着皱巴巴的纸、轻松笑着画圈的小人 -->
+    <path d="M230 1010 l16 -300 l260 -16 l12 316 z" stroke-width="5"/>
+    <path d="M262 766 q120 -16 220 -8 M258 838 q120 -12 232 -4" stroke-width="2.6" opacity="0.5"/>
+    <circle cx="350" cy="800" r="26" stroke-width="3.6"/>
+    <circle cx="420" cy="812" r="22" stroke-width="3.6"/>
+    <path d="M376 800 l20 10 M388 836 l16 -8" stroke-width="3"/>
+    <circle cx="450" cy="800" r="34" stroke-width="5"/>
+    <path d="M434 808 q16 14 32 0" stroke-width="4"/>
+    <path d="M450 834 v66 M450 852 l-30 20 M450 852 l30 20 M450 900 l-24 34 M450 900 l24 34" stroke-width="4.6"/>
+  </g>
+
+  <!-- 红笔强调（笑脸的圈） -->
+  <g filter="url(#rough)" fill="none" stroke="#e23b2e" stroke-width="5" stroke-linecap="round">
+    <path d="M398 770 q72 -28 100 14 q18 46 -40 64 q-72 10 -76 -40 q0 -32 16 -38"/>
+  </g>
+
+  <!-- ===== 文字层（清晰） ===== -->
+  <text x="450" y="100" text-anchor="middle" font-family="STXingkai,'华文行楷',KaiTi,'楷体',serif"
+        font-size="92" fill="#1c1c1c">精美的图</text>
+  <text x="450" y="1140" text-anchor="middle" font-family="STXingkai,'华文行楷',KaiTi,'楷体',serif"
+        font-size="100" fill="#e23b2e">骗了你</text>
+</svg>

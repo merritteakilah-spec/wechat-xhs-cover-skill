@@ -1,0 +1,9 @@
+# Chrome 渲染时生成的临时 HTML
+*.render.html
+
+# 系统/编辑器
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/

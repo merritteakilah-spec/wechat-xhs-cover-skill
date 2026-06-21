@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1175 500">
+  <defs>
+    <filter id="rough" x="-6%" y="-6%" width="112%" height="112%">
+      <feTurbulence type="turbulence" baseFrequency="0.012 0.015" numOctaves="2" seed="7" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="2.2" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
+
+  <!-- 纯白背景 -->
+  <rect width="1175" height="500" fill="#ffffff"/>
+
+  <!-- 两侧背景延伸（安全区外，可裁切） -->
+  <g filter="url(#rough)" fill="none" stroke="#cfcfcf" stroke-width="2.4" opacity="0.7" stroke-linecap="round">
+    <circle cx="120" cy="250" r="50"/>
+    <path d="M70 400 q40 -22 82 0"/>
+    <path d="M150 120 q-10 22 8 34"/>
+    <circle cx="1058" cy="252" r="44"/>
+    <path d="M1014 110 l26 26 M1040 110 l-26 26"/>
+    <path d="M1008 392 h66"/>
+  </g>
+
+  <!-- ===== 核心构图（中心 1:1 安全区 x[337,837]） ===== -->
+  <g filter="url(#rough)" fill="none" stroke="#1c1c1c" stroke-linecap="round" stroke-linejoin="round">
+
+    <!-- 左：被困在豪华信息图边框里、皱眉的小人 -->
+    <rect x="372" y="92" width="160" height="150" stroke-width="3.4"/>
+    <!-- 边框上密密麻麻的小箭头/图标，制造"过度精致"感 -->
+    <g stroke-width="2">
+      <path d="M384 104 h18 M398 100 l4 4 -4 4"/>
+      <path d="M384 128 h18 M398 124 l4 4 -4 4"/>
+      <path d="M384 152 h18 M398 148 l4 4 -4 4"/>
+      <rect x="500" y="104" width="20" height="14"/>
+      <circle cx="510" cy="140" r="8"/>
+      <path d="M500 168 h20 M500 178 h14 M500 188 h20"/>
+    </g>
+    <!-- 小人（皱眉） -->
+    <circle cx="452" cy="150" r="17" stroke-width="3.2"/>
+    <path d="M444 146 q8 -6 16 0" stroke-width="2.6"/>     <!-- 皱眉 -->
+    <path d="M447 156 q5 4 10 0" stroke-width="2.4"/>      <!-- 嘴角下垂 -->
+    <path d="M452 167 v34 M452 176 l-16 12 M452 176 l16 12 M452 201 l-13 18 M452 201 l13 18" stroke-width="3"/>
+
+    <!-- 中间分隔线 -->
+    <path d="M587 96 v210" stroke-width="5"/>
+
+    <!-- 右：对着皱巴巴的纸、轻松笑着画圈的小人 -->
+    <path d="M636 250 l8 -150 l130 -8 l6 158 z" stroke-width="3.2"/>   <!-- 皱巴巴的纸 -->
+    <path d="M650 132 q60 -8 110 -4 M648 168 q60 -6 116 -2" stroke-width="1.6" opacity="0.5"/>
+    <circle cx="690" cy="150" r="13" stroke-width="2.4"/>
+    <circle cx="724" cy="156" r="11" stroke-width="2.4"/>
+    <path d="M703 150 l10 5 M709 168 l8 -4" stroke-width="2"/>        <!-- 圈之间的箭头 -->
+    <!-- 小人（微笑） -->
+    <circle cx="712" cy="150" r="17" stroke-width="3.2"/>
+    <path d="M704 154 q8 7 16 0" stroke-width="2.6"/>      <!-- 笑 -->
+    <path d="M712 167 v34 M712 176 l-16 10 M712 176 l16 10 M712 201 l-13 18 M712 201 l13 18" stroke-width="3"/>
+  </g>
+
+  <!-- 关键元素红笔强调（笑脸的圈） -->
+  <g filter="url(#rough)" fill="none" stroke="#e23b2e" stroke-width="3.4" stroke-linecap="round">
+    <path d="M676 134 q40 -16 56 8 q10 26 -22 36 q-40 6 -42 -22 q0 -18 8 -22"/>
+  </g>
+
+  <!-- ===== 文字层（不进 rough 滤镜，保持清晰） ===== -->
+  <text x="587" y="408" text-anchor="middle" font-family="STXingkai,'华文行楷',KaiTi,'楷体',serif"
+        font-size="70" fill="#1c1c1c">精美的图，<tspan fill="#e23b2e">骗了你</tspan></text>
+</svg>
